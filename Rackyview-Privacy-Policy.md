@@ -2,7 +2,7 @@
 
 **There are no ads, no analytics, no third-party, no user tracking, no nothing. Only Rackspace's services.**
 
-The app communicates over a secure connection(https), using Rackspace's API documentation: http://docs.rackspace.com/. There's a trick to reaching ticketing though. Had to emulate how the website does it; still secure connection just not API format like Rackspace's docs.
+The app communicates over a secure connection(https) and everything it does is documented in Rackspace's API documentation: http://docs.rackspace.com/. There's a trick to reaching ticketing though. That API is not exactly documented, but it works. It's the same method the Rackspace website uses.
 
 Normally the app only keeps the authtoken that is returned by Rackspace's identity API in the normal appdata area. The authtoken expires in about 24hrs, or some amount of idle time, and it cannot be used to reach the billing info of your account. It's like how you log into the website and Rackspace eventually expires your session.
 
