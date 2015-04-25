@@ -1,4 +1,4 @@
-# Rackyview Privacy Policy
+# Rackyview Privacy Policy 
 
 **There are no ads, no analytics, no third-party, no user tracking, no nothing. Only Rackspace's services.**
 
