@@ -1,1 +1,10 @@
 # Rackyview Privacy Policy
+
+There are no ads, no analytics, no third-party besides Rackspace. The app communicates over a secure connection(https), using Rackspace's API documentation: http://docs.rackspace.com/. There's a trick to reaching ticketing though. Had to emulate how the website does it; still secure connection just not API format like Rackspace's docs.
+
+Normally the app only keeps the authtoken that is returned by Rackspace's identity API in the normal appdata area. The authtoken expires in about 24hrs, or some amount of idle time, and it cannot be used to reach the billing info of your account. It's like how you log into the website and Rackspace eventually expires your session.
+
+If you get tired of entering your password, there is a "Remember Password" option. If you use it, your password is encrypted as best as I can then put into the iOS device's keychain. I'm not a cryptography expert so the encryption I do means nothing. I just did it for fun. But the fact that it's stored in the keychain protects your password with Apple's Security experts. Only the app that put the data there is the app that can get it out. It's the safest place in an iOS device to put sensitive data.
+
+That's it.
+
