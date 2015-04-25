@@ -1,6 +1,6 @@
 # Rackyview Privacy Policy
 
-**There are no ads, no analytics, no third-party, no nothing. Only Rackspace's servers.**
+**There are no ads, no analytics, no third-party, no user tracking, no nothing. Only Rackspace's services.**
 
 The app communicates over a secure connection(https), using Rackspace's API documentation: http://docs.rackspace.com/. There's a trick to reaching ticketing though. Had to emulate how the website does it; still secure connection just not API format like Rackspace's docs.
 
